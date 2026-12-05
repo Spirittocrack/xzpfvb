@@ -1,0 +1,209 @@
+{
+  "logros": [
+    {
+      "clave": "charlatan",
+      "nombre": "Charlatán",
+      "descripcion": "Escribe 100 mensajes",
+      "tipo": "mensajes",
+      "meta": 100,
+      "icono": "libro"
+    },
+    {
+      "clave": "parlanchin",
+      "nombre": "Parlanchín",
+      "descripcion": "Escribe 1.000 mensajes",
+      "tipo": "mensajes",
+      "meta": 1000,
+      "icono": "libro"
+    },
+    {
+      "clave": "leyenda-del-chat",
+      "nombre": "Leyenda del chat",
+      "descripcion": "Escribe 5.000 mensajes",
+      "tipo": "mensajes",
+      "meta": 5000,
+      "icono": "pluma"
+    },
+    {
+      "clave": "cerebrito",
+      "nombre": "Cerebrito",
+      "descripcion": "Acierta 10 preguntas de trivia",
+      "tipo": "trivia",
+      "meta": 10,
+      "icono": "diamante"
+    },
+    {
+      "clave": "sabio",
+      "nombre": "Sabio de la comunidad",
+      "descripcion": "Acierta 50 preguntas de trivia",
+      "tipo": "trivia",
+      "meta": 50,
+      "icono": "estrella"
+    },
+    {
+      "clave": "querido",
+      "nombre": "Querido por todos",
+      "descripcion": "Recibe 10 gracias",
+      "tipo": "gracias",
+      "meta": 10,
+      "icono": "corazon"
+    },
+    {
+      "clave": "idolo",
+      "nombre": "Ídolo de la comunidad",
+      "descripcion": "Recibe 50 gracias",
+      "tipo": "gracias",
+      "meta": 50,
+      "icono": "corazon"
+    },
+    {
+      "clave": "ahorrador",
+      "nombre": "Ahorrador",
+      "descripcion": "Junta 1.000 esmeraldas",
+      "tipo": "esmeraldas",
+      "meta": 1000,
+      "icono": "esmeralda"
+    },
+    {
+      "clave": "magnate",
+      "nombre": "Magnate",
+      "descripcion": "Junta 10.000 esmeraldas",
+      "tipo": "esmeraldas",
+      "meta": 10000,
+      "icono": "oro"
+    },
+    {
+      "clave": "artesano",
+      "nombre": "Artesano",
+      "descripcion": "Craftea tu primera herramienta",
+      "tipo": "herramientas",
+      "meta": 1,
+      "icono": "pico",
+      "requiere": "craftear"
+    },
+    {
+      "clave": "maestro-herrero",
+      "nombre": "Maestro herrero",
+      "descripcion": "Craftea todas las herramientas",
+      "tipo": "herramientas",
+      "meta": 5,
+      "icono": "hierro",
+      "requiere": "craftear"
+    },
+    {
+      "clave": "constante",
+      "nombre": "Constante",
+      "descripcion": "Cobra el !diario 7 días seguidos",
+      "tipo": "racha",
+      "meta": 7,
+      "icono": "reloj"
+    },
+    {
+      "clave": "enamorado",
+      "nombre": "Enamorado/a",
+      "descripcion": "Cásate con alguien",
+      "tipo": "casado",
+      "meta": 1,
+      "icono": "anillo"
+    },
+    {
+      "clave": "fiestero",
+      "nombre": "Fiestero/a",
+      "descripcion": "Apúntate a 3 eventos",
+      "tipo": "eventos",
+      "meta": 3,
+      "icono": "pastel"
+    },
+    {
+      "clave": "explorador",
+      "nombre": "Explorador",
+      "descripcion": "Encuentra 10 mobs distintos",
+      "tipo": "coleccion",
+      "meta": 10,
+      "icono": "huevo",
+      "requiere": "explorar"
+    },
+    {
+      "clave": "naturalista",
+      "nombre": "Naturalista",
+      "descripcion": "Encuentra 25 mobs distintos",
+      "tipo": "coleccion",
+      "meta": 25,
+      "icono": "huevo",
+      "requiere": "explorar"
+    },
+    {
+      "clave": "coleccion-completa",
+      "nombre": "Coleccionista",
+      "descripcion": "Completa la colección de mobs",
+      "tipo": "coleccion",
+      "meta": 40,
+      "icono": "trofeo",
+      "requiere": "explorar",
+      "completa": true
+    },
+    {
+      "clave": "brillo",
+      "nombre": "¡Qué brillo!",
+      "descripcion": "Encuentra un mob brillante",
+      "tipo": "brillantes",
+      "meta": 1,
+      "icono": "estrella",
+      "requiere": "explorar"
+    },
+    {
+      "clave": "cazajefes",
+      "nombre": "Cazajefes",
+      "descripcion": "Ayuda a vencer a un jefe",
+      "tipo": "jefes",
+      "meta": 1,
+      "icono": "espada",
+      "requiere": "atacar"
+    },
+    {
+      "clave": "veterano",
+      "nombre": "Veterano de guerra",
+      "descripcion": "Ayuda a vencer a 10 jefes",
+      "tipo": "jefes",
+      "meta": 10,
+      "icono": "espada",
+      "requiere": "atacar"
+    },
+    {
+      "clave": "matadragones",
+      "nombre": "Matadragones",
+      "descripcion": "Ayuda a vencer al Dragón del End",
+      "tipo": "dragon",
+      "meta": 1,
+      "icono": "huevo_dragon",
+      "requiere": "atacar",
+      "mundo": "minecraft"
+    },
+    {
+      "clave": "amigo-de-bigotes",
+      "nombre": "Amigo de Bigotes",
+      "descripcion": "Cuida a Bigotes 20 veces",
+      "tipo": "gatito",
+      "meta": 20,
+      "icono": "gato",
+      "requiere": "gatito"
+    },
+    {
+      "clave": "granjero",
+      "nombre": "Granjero/a",
+      "descripcion": "Cosecha 25 parcelas",
+      "tipo": "cosechas",
+      "meta": 25,
+      "icono": "pastel",
+      "requiere": "cosechar"
+    },
+    {
+      "clave": "campeon",
+      "nombre": "Campeón/a de temporada",
+      "descripcion": "Queda entre los 3 primeros de una temporada",
+      "tipo": "podio",
+      "meta": 1,
+      "icono": "trofeo"
+    }
+  ]
+}

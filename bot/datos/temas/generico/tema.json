@@ -1,0 +1,14 @@
+{
+  "nombre": "Genérico",
+  "mundos": [],
+  "moneda": {
+    "singular": "croqueta",
+    "plural": "croquetas",
+    "masculina": false
+  },
+  "alias": {
+    "croquetas": "esmeraldas",
+    "top-croquetas": "top-esmeraldas"
+  },
+  "presentacion": "También tengo trivia, juegos para dos, croquetas, casino, clanes, temporadas, encuestas, sorteos y eventos."
+}

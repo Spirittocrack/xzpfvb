@@ -1,0 +1,13 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+#docker compose up -d   → enciende Bigotes y lo vuelve a encender si se cae o se reinicia el equipo
+#docker compose logs -f → su consola
+#docker compose pull && docker compose up -d → actualizarlo a la última versión
+services:
+  bigotes:
+    image: ghcr.io/mihzuk/bigotes-bot:latest
+    #para construirla desde el código en vez de descargarla: docker compose up -d --build
+    build: .
+    env_file: .env
+    volumes:
+      - ./datos:/app/datos
+    restart: unless-stopped

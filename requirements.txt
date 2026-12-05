@@ -1,0 +1,20 @@
+# Las versiones exactas de todo (también lo que traen las dependencias) están en constraints.txt:
+# así el servidor instala lo mismo que se probó en GitHub Actions.
+-c constraints.txt
+
+# zarpa, la librería de AltAmino de Bigotes (https://github.com/mihzuk/zarpa), que nace del
+# fork de altamino.py. Se instala de PyPI en una versión probada (dependabot avisa de las nuevas).
+zarpa==0.18.0
+#para dibujar las tarjetas de !perfil y !top
+Pillow==13.0.0
+#clasificación local de imágenes explícitas o violentas
+numpy==2.4.2
+onnxruntime==1.32.0
+#zonas horarias (BOT_ZONA_HORARIA): Windows y algunos servidores no las traen
+tzdata==2026.6
+#para buscar vídeos de YouTube en la sala de proyección (solo busca: no descarga nada)
+yt-dlp==2026.11.23
+#la voz de !voz: edge-tts dice el texto y PyAV lo convierte en nota de voz (sin ffmpeg en el servidor).
+#PyAV 19 ya no sirve para Python 3.11; la 18 tiene una sola versión para 3.11 en adelante
+edge-tts==7.4.2
+av==18.1.1

@@ -1,0 +1,49 @@
+{
+  "nombre": "Sonic",
+  "mundos": [
+    "sonic"
+  ],
+  "moneda": {
+    "singular": "anillo",
+    "plural": "anillos",
+    "masculina": true
+  },
+  "alias": {
+    "anillos": "esmeraldas",
+    "top-anillos": "top-esmeraldas"
+  },
+  "palabras": {
+    "Aprendiz de aventurero": "Aprendiz de héroe",
+    "reto creativo": "reto de fanart",
+    "tema creativo": "tema de fanart",
+    "tu creación": "tu fanart",
+    "¡a crear!": "¡a dibujar!",
+    "Crea algo": "Dibuja algo",
+    "fuera, monstruos": "fuera, badniks",
+    "tres bombas... explotan": "tres Eggman... explotan",
+    "El monstruo se ha llevado al pobre muñeco": "Un badnik se ha llevado al pobre Flicky",
+    "Que tengas un día lleno de suerte y sin monstruos": "Que tengas un día lleno de anillos y sin badniks",
+    "espantar 9.999 monstruos": "espantar 9.999 badniks",
+    "Leyenda viviente": "Leyenda de Green Hill",
+    "Domador de monstruos": "Domador de badniks",
+    "Marco brillante": "Marco de Chaos Emerald",
+    "Marco de medianoche": "Marco metálico",
+    "!mob creeper": "!mob tails",
+    "!favorito creeper": "!favorito tails",
+    "creeper: su ficha": "tails: su ficha",
+    "creeper: sale en tu perfil": "tails: sale en tu perfil",
+    "tu creeper por su enderman": "tu tails por su knuckles",
+    "creeper por enderman": "tails por knuckles",
+    "warden": "tails",
+    "zombi": "flicky",
+    "mobs": "personajes",
+    "mob": "personaje",
+    "Las espadas pegan más fuerte y el escudo a veces para sus golpes: mira las !recetas. ": "",
+    "(o !jefe invocar dragón)": "(o !jefe invocar metal)",
+    "Minecraft": "Sonic",
+    "creepers": "badniks",
+    "creeper": "badnik"
+  },
+  "presentacion": "También tengo trivia de Sonic, juegos para dos, anillos, casino, clanes, temporadas, encuestas, sorteos y eventos.",
+  "creditos": "Sonic y sus personajes son de SEGA: no soy un proyecto oficial de SEGA."
+}

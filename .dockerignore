@@ -1,0 +1,14 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+#lo que no entra en la imagen: secretos, datos, entornos y lo de desarrollo
+.env
+.venv/
+datos/
+.git/
+.github/
+tests/
+docs/
+**/__pycache__/
+*.pyc
+.ruff_cache/
+.mypy_cache/
+.coverage
